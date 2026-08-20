@@ -31,6 +31,9 @@ This project was created to:
 ## 📸 Screenshots
 <img width="1897" height="877" alt="image" src="https://github.com/user-attachments/assets/55accaac-83de-40fd-8e8d-b101d3005645" />
 
+<img width="1888" height="812" alt="image" src="https://github.com/user-attachments/assets/aedd4238-0af9-4d7f-8f54-a506e901a95b" />
+
+
 <img width="1877" height="869" alt="image" src="https://github.com/user-attachments/assets/644638f4-6cda-4dbf-b4a1-f68bb9976bd0" />
 
 <img width="1899" height="846" alt="image" src="https://github.com/user-attachments/assets/8c21dcea-ee51-423a-8d92-58fd32d1244a" />
