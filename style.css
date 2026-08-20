@@ -1,0 +1,499 @@
+* {
+    margin: 0px ;
+    border : border box;
+    font-family:Arial ;  
+}
+
+body {
+    background-image: url(hero-section.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: rgba(0,0,0,0.8);
+    background-blend-mode: darken;
+}
+
+.top-panel {
+    height: 80px;
+    width : 80% ;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 20px 100px;
+    
+}
+.logo-div {
+    height:40x;
+    width : 394px;
+    margin-left:16px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.logo {
+    height: 41px;
+    width : 150px;
+    font-size: 29px;
+    font-weight: 700;
+   
+}
+
+.signin-dic {
+    height : 30px;
+    width:100%;
+    display: flex;
+    justify-content: end;
+    align-items:end;
+   
+}
+
+.top-panel-signin {
+    height : 30px;
+    width : 80px;
+    background-color: red;
+    color : white ;
+    border-radius: 4%;
+    text-align: center;
+    padding-top: 10px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.top-panel-signin:hover {
+    border : 2px solid white;
+    background-color: rgb(175, 14, 14);
+  
+}
+
+.hero-section {
+    height : 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+   /* background-color: black; */
+    padding: 0rem 0rem;
+}   
+
+.central-div {
+
+   height: 420px;
+   width : 98%;
+   margin:-32px 0px 60px;
+   padding: 32px 32px 32px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center; 
+   align-content: center;
+
+ 
+}
+
+
+.main-heading {
+  
+    height : 110px;
+    width : 590px;
+    color:White;
+    font-size: 25px;
+    font-weight: 100; 
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.main-heading h1 {
+    margin-bottom: 12px;
+}
+.main-heading p {
+    margin-bottom: 30px;;
+    text-align: center;
+    font-size: 1.1rem;  
+}
+
+.main-heading h3 {
+    font-size: 1.2rem;  
+    font-weight: 100;
+}
+
+.main-head2 {
+    height:88px;
+    display: flex;
+    justify-content: centre;
+    align-items:center ;
+    flex-wrap: wrap;
+
+}
+
+.enter-details {
+    height : 60px;
+    width : 589px;
+    padding-top: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.abc {
+    height: 43px;
+    width : 320px;
+    padding: 9px 14px 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    color:rgba(255,255,255,1);
+    background-color:transparent;
+    border-radius: 6px;
+    border: 1px solid rgb(232, 225, 225);
+    margin-right: 10px;
+}
+
+.xyz {
+ 
+    height: 62px;
+    width : 212px;
+    padding-bottom: 6px; 
+    background-color: red;
+    color : white ;
+    font-size: 1.3rem;
+    font-weight : 600;
+    border-radius: 6px;
+    font-family :'Segoe UI';
+
+}
+
+.xyz:hover {
+    border : 2px solid white;
+    background-color: rgb(175, 14, 14);
+   
+}
+
+.bottom-panel{
+    height: 1800px;
+   /* width:98%; */
+   margin : 40px 0px 0px 0px; 
+    background-color:  #000000 ;
+   
+    opacity: 0.8;
+    background-blend-mode: darken;
+    border: none;
+    border-top: transparent;
+    border-bottom: none;
+    
+    border-top-left-radius: 100% 3.87%;
+    border-top-right-radius: 100% 3.85%;
+
+}
+
+.trend-panel {
+    height: 80px;
+   /* width: 98%; */
+    color:white;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding-left: 70px;
+    background-image: transparent;
+    border:0.24rem solid red;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    border-top-left-radius: 100% 100%;
+    border-top-right-radius: 100% 100%;
+}
+
+.trend-panel h2 {
+    font-size: 1.9rem;
+    height: 30px;
+    width: 98%;
+    padding-top: 50px;
+    
+     
+}
+
+.contents {
+    height:2000x;
+    width: 98%; 
+    margin-top:32px;
+
+}
+
+.contents ul {
+    height: 252px;
+    list-style-type: none;
+     display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+     
+}
+
+li {
+    height: 252px;
+    width: 190px;
+     border-radius: 20px;
+}
+.image-b {
+    height: 252px;
+    width: 186px;
+    padding: 0px;
+    background-color: none;
+    border: none;
+    border-radius: 20px;
+      /* transition :  transform 0.5s ease;  */
+}
+
+.image-b:hover {
+    transform: scale(1.1);
+     
+}
+
+.p-image {
+    height : 252px;
+    width :  186px;
+    background-size: cover; 
+     border-radius: 20px;  
+}
+
+.reasons-to {
+    height : 550px;
+    margin-top: 80px;
+
+}
+.div-h2 {
+    font-size: 1.1rem;
+    margin-top: 40px;
+    color:white;
+    margin-left: 75px;
+    margin-bottom: 15px;
+}
+
+.div-info {
+    height: 290px;
+    width: 1160px;
+    display: flex;
+    justify-content: center;
+    align-items :center;
+    flex-wrap: wrap;
+    margin-left:100px;
+    margin-right:80px;
+
+
+}
+
+.icon {
+    height:72px;
+    display: flex;
+    justify-content: end;
+}
+
+.box1 {
+    height: 50px;
+    width : 500px;
+    margin : 10px 10px 10px; 
+    padding : 24px 16px 128px;
+    background-color: rgba(248, 29, 29, 0.8);
+    background-blend-mode: darken;
+    border-radius: 10px;
+    color : white;
+    font-size: 1.4rem;  
+}
+
+.box1 p {
+    font-size: 1.2rem;
+    color :#e7e6e1;
+}
+
+.box1:hover {
+     transform: scale(1.03);
+      
+}
+
+.div-h3 {
+    height: 30px;
+    margin-top: 16px ;
+    margin-bottom:16px;
+}
+
+.faq-div {
+    height:500px;
+    width:1060px;
+    margin-bottom: 20px;
+  
+}
+
+.div-ques {
+    height: 400px;
+    width: 1015px;
+    margin-bottom: 13px;
+    margin-left: 50px;
+}
+
+.div-ques h2 {
+    color: white;
+    padding-left: 100px;
+    font-size: 1.3rem;
+    margin-bottom: 18px;
+}
+
+.faq-que-ul {
+    height: 302px;
+    width: 1015px;
+    margin-left: 80PX;
+    padding-left : 10px;
+    padding-right: 10px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-wrap: wrap;
+
+}
+
+.div-ques li {
+    height:72px;
+    width: 1015px;
+   /* border: 1px solid whitesmoke; */
+    margin-bottom: 20px;
+    margin-left: 50px;
+    
+}
+
+.faq-button {
+    height:82px;
+    width: 1015px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding-left: 20px;
+    font-size: 1.5rem;
+    color: white;
+    background-color: rgb(74, 73, 73);
+    background-blend-mode: darken;
+    opacity: 0.9;
+    border: none;
+    border:border box;
+}
+
+.faq-button:hover {
+    background-color: rgb(107, 106, 106);
+}
+
+.contact-div {
+    height: 116px;
+    width : 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left:100px;
+    margin-top:80px;
+    flex-wrap: wrap;
+    
+}
+
+.contact-div h3 {
+    height: 24px ;
+    width: 970.67px;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+
+.inner-contact-div {
+    height: 96px;
+    width: 970.67px;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    margin-left: 0px;
+    
+}
+
+.foot-abc {
+    height: 32px;
+    width: 580.73px;
+    padding: 24px 10px 12px;
+    border-radius: 6px;
+    background-color: transparent;
+     border: 0.7px solid whitesmoke;
+     color:whitesmoke;
+     margin-right: 10px;
+     font-size: 1.2rem;
+     font-weight: 100;
+
+}
+
+.foot-xyz {
+    height: 73px;
+    width: 210px;
+    background-color: red;
+    color : white ;
+    font-size: 1.3rem;
+    font-weight : 600;
+    border-radius: 6px;
+    font-family :'Segoe UI';
+    border: none;
+    padding: 0px;
+}
+.foot-xyz:hover {
+    border : 2px solid white;
+    background-color: rgb(175, 14, 14);
+    
+}
+
+
+.footer {
+   background-color: #000000;
+   opacity: 0.8;
+   border: transparent;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-wrap: wrap;
+}
+.footer-start{
+     
+    height:520px;
+    width:790.67px;
+    color: #FFFFFFB1;    
+}
+
+.div-ft-an {
+    height: 28px ;
+    width : 800px;
+    font-size: 1.1rem;  
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: start;
+}
+.foot-a {
+    text-decoration: underline;
+    color:#FFFFFFB1;
+}
+
+.foot-ul-div {
+    height: 280px;
+    width:1200px;    
+}
+
+.div-of-ul {
+    height: 270px;
+    width : 1200px ;
+    display: flex;
+    justify-content:start;
+    align-items: center; 
+    flex-wrap: wrap;
+    padding-left: 0px;
+    
+}
+
+.ft-lst {
+    height: 21px;
+    width: 320px;
+    list-style-type: none;
+    margin-bottom: 10px;
+    
+}
